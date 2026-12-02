@@ -11,5 +11,5 @@ I will mainly be using Go, but I might try some other languages as well.
 ## **Note**
 
 - I will try to not post my puzzle input, so you will have to get your own.
-- Go solutions were written in go1.23.2, and may not work on older versions.
+- Go solutions were written in go1.26.8, and may not work on older versions.
 - python solutions were written in python 3.14.4, and may not work on older versions.

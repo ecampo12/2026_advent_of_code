@@ -28,14 +28,21 @@ if [[ $VALIDSESSION =~ "Puzzle inputs differ by user." ]] || [[ $VALIDSESSION =~
     return
 fi
 
-if [[ -d "${project}" ]]; then
-        cd $project
-        return
-    fi
+if [ -d "Python/${project}" ] || [ -d "Go/${project}" ]; then
+	echo "Folder for day ${day} already exists. Cannot continue."
+	exit 1
+fi
 
-mkdir ${project}
+if [ "$2" = "py" ]; then
+	mkdir -p Python/${project}
+	cd Python/${project}
+else
+	mkdir -p Go/${project}
+	cd Go/${project}
+fi
+# mkdir ${project}
 
-cd ${project}
+# cd ${project}
 
 curl -s "https://adventofcode.com/${year}/day/${day}/input" --cookie "session=${AOC_SESSION}" -o input.txt
 # Remove the trailing blank line
