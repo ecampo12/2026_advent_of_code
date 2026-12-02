@@ -8,7 +8,12 @@ func TestPart1(t *testing.T) {
 	tests := []struct {
 		input    []string
 		expected int
-	}{}
+	}{
+		{
+			input:    []string{"57", "57", "55", "57", "76", "78", "57", "45", "43", "78", "43", "76", "43", "78", "57", "45", "57", "76", "43", "43", "76"},
+			expected: 186276,
+		},
+	}
 
 	if len(tests) == 0 {
 		t.Log("Not implemented")
@@ -28,7 +33,10 @@ func TestPart2(t *testing.T) {
 	tests := []struct {
 		input    []string
 		expected int
-	}{}
+	}{{
+			input:    []string{"57", "57", "55", "57", "76", "78", "57", "45", "43", "78", "43", "76", "43", "78", "57", "45", "57", "76", "43", "43", "76"},
+			expected: 193050,
+		},}
 
 	if len(tests) == 0 {
 		t.Log("Not implemented")
